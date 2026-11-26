@@ -1,4 +1,4 @@
-# train-ticket-alert-bot
+# trenitalia-train-bookable-bot
 
 A Telegram bot that watches a specific Trenitalia train and messages everyone subscribed the moment its tickets go on sale.
 
@@ -38,8 +38,8 @@ The bot uses the same JSON endpoint the lefrecce.it website calls when you searc
 3. Configure and run:
 
 ```bash
-git clone https://github.com/<you>/train-ticket-alert-bot.git
-cd train-ticket-alert-bot
+git clone https://github.com/koba2002/trenitalia-train-bookable-bot.git
+cd trenitalia-train-bookable-bot
 pip install -r requirements.txt
 cp .env.example .env        # fill in token, train number, stations, time
 set -a; source .env; set +a
